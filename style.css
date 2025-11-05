@@ -1,0 +1,336 @@
+* {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    overflow-x: auto;
+    min-width: 1440px;
+    font-family: 'Euclid Circular A', sans-serif;
+    background-color: #fff;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 70px;
+    padding: 24px 72px 32px 72px;
+    background-color: #FAFAFA;
+}
+
+.logotext {
+    font-size: 24px;
+    font-weight: 500;
+    color: #374151;  
+}
+
+.searchbar {
+    border-bottom: 1px solid #9CA3AF;
+}
+
+.searchicon {
+    color: #9CA3AF;
+    padding-right: 16px;
+}
+
+.search {
+    outline: none;
+    border: none;
+    background-color: transparent;
+    margin-bottom: 4px;
+    font-size: 16px;
+    font-weight: 400;
+    color: #374151;
+}
+
+.search::placeholder {
+    color: #9CA3AF;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu li {
+    padding: 20px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #6B7280;
+}
+
+.menu .basket {
+    color: #1F2937;
+    font-weight: 600;
+}
+
+/* Product Links */
+.products {
+    background-color: #FFFFFF;
+    padding: 20px 72px;
+}
+
+.productlinks {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    white-space: nowrap;
+}
+
+.productlinks li a {
+    color: #374151;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.productlinks li span {
+    background-color: #EB5757;
+    padding: 4px 8px;
+    border-radius: 2px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #FFFFFF;
+}
+
+/* Hero Section */
+.hero-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch; /* both sides same height */
+    height: 650px; /* you can adjust this if needed */
+}
+
+.herotext {
+    flex: 1;
+    background: url(./images/pattern.png), #1C2333;
+    background-blend-mode: multiply;
+    display: flex;
+    align-items: center;
+}
+
+.box {
+    background-color: #1F2937;
+    margin-bottom: 130px;
+    margin-top: 130px;
+    margin-left: 96px;
+    margin-right: 278px;
+    padding: 40px;
+    white-space: nowrap;
+}
+
+.percentage {
+    font-size: 56px;
+    font-weight: 600;
+    color: #FAFAFA;
+    margin-bottom: 16px;
+    white-space: nowrap;
+}
+
+.arrivals {
+    color: #F7C59F;
+    font-size: 56px;
+    font-weight: 600;
+    margin-bottom: 24px;
+}
+
+.introduction {
+    color: #F3F4F6;
+    font-weight: 400;
+    margin-bottom: 56px;
+    white-space: nowrap;
+}
+
+button {
+    background: transparent;
+    padding: 12px 15px;
+    height: 44px;
+    width: 235px;
+    color: #FAFAFA;
+    border: 1px solid #FAFAFA;
+    cursor: pointer;
+}
+
+.herobutton .arrow {
+    padding-left: 5px;
+}
+
+.imagesection {
+    flex: 1;
+    background-color: #F7C59F;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%; /* perfectly matches hero text height */
+}
+
+.circle {
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.heroimage {
+    width: 80%;
+    height: auto;
+    object-fit: contain;    
+}
+.displaysection{
+    width: 100%;
+    margin-top: 90px;
+    
+}
+.highlight {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center; /* optional, keeps multi-line text centered */
+    width: 100%;
+    font-size: 24px;
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 8px;
+}
+.underline{
+    width: 88px;
+    height: 4px;
+    /*margin-bottom: 48px;*/
+    background-color: #374151;
+    justify-content: center;
+    align-items: center;
+    margin: 0px auto;
+}
+.imagesgrid{
+    margin-top: 48px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.firstimage{
+    background-image: url("./images/shoes.png");
+    width: 466px;
+    height: 506px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    object-fit: cover;
+}
+.secondimage{
+    background-image: url("./images/collections.png");
+    height: 506px;
+    width: 762px;
+    object-fit: cover;
+}
+.firsttext{
+    font-size: 56px;
+    font-weight: 600;
+    color: #FAFAFA;
+    margin: 173px 54px 54px 0px;
+    text-align: center;
+}
+.productdetails{
+		width: 220px;
+		height: 100px;
+    background-color: #4B5563;
+    opacity: 0.6;
+    margin-top: 71px;
+    margin-left: 20px;
+    margin-bottom: 20px;
+    margin-right: 255px;
+    padding: 10px;
+}
+.producttitle{
+    color: #F9FAFB;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+.productprice{
+    font-size: 12px;
+    margin-bottom: 16px;
+    color: #F3F4F6;
+    font-weight: 500;
+    letter-spacing: 6%;
+    line-height: auto;
+}
+.productdiscount{
+    font-size: 14px;
+    font-weight: 500;
+    color: #F9FAFB;
+}
+.vat{
+    font-weight: 400;
+}
+.secondtext{
+    font-size: 56px;
+    font-weight: 600;
+    color: #FAFAFA;
+    margin: 173px 118px 0px 118px;
+    text-align: center;
+    }
+    .productdetails2{
+		width: 290px;
+		height: 100px;
+    background-color: #4B5563;
+    opacity: 0.6;
+    margin-top: 71px;
+    margin-left: 20px;
+    margin-bottom: 20px;
+    margin-right: 255px;
+    padding: 10px;
+}
+.imagesgrid2{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.thirdimage{
+    background-image: url("./images/arrivals.png");
+    height: 506px;
+    width: 762px;
+    object-fit: cover;
+    margin-right: 20px;
+}
+.thirdtext{
+    font-size: 56px;
+    font-weight: 600;
+    color: #FAFAFA;
+    margin: 173px 118px 140px 118px;
+    text-align: center;
+    }
+  .fourthimage{
+    background-image: url("./images/items.png");
+    width: 466px;
+    height: 506px;
+    margin-bottom: 20px;
+    object-fit: cover;
+}
+.fourthtext{
+    font-size: 56px;
+    font-weight: 600;
+    color: #FAFAFA;
+    margin: 173px 54px 0px 54px;
+    text-align: center;
+    }
+    .productdetails3{
+	width: 220px;
+		height: 100px;
+    background-color: #4B5563;
+    opacity: 0.6;
+    margin-top: 71px;
+    margin-left: 20px;
+    margin-bottom: 20px;
+    margin-right: 255px;
+    padding: 10px;
+    }
+    
